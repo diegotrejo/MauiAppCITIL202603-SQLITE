@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppCITIL202603.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+           
+
+            <Label
+                Text="FORMULARIO DE PRODUCTOS"
+                FontSize="32"
+                HorizontalOptions="Center" />
+
+            <Label Text="Ingrese el ID del producto:"/>
+            <Entry x:Name="txtId" Placeholder="ID del producto" />
+
+            <Label Text="Ingrese el nombre del producto:"/>
+            <Entry x:Name="txtNombre" Placeholder="Nombre del producto" />
+
+            <Label Text="Ingrese la descripcion del producto:"/>
+            <Entry x:Name="txtDescripcion" Placeholder="Descripción del producto" />
+
+            <Label Text="Ingrese el stock del producto:"/>
+            <Entry x:Name="txtStock" Placeholder="Stock" />
+
+            <Label Text="Ingrese el precio del producto:"/>
+            <Entry x:Name="txtPrecio" Placeholder="Precio" />
+
+            <Label Text="Ingrese el IVA aplcable al producto:"/>
+            <Entry x:Name="txtIVA" Placeholder="IVA" />
+
+            <Button
+                x:Name="cmdGuardar"
+                Text="Guardar"
+                HorizontalOptions="Center"
+                Clicked="cmdGuardar_Clicked" />
+
+            <Button
+                x:Name="cmdLeer"
+                Text="Leer"
+                HorizontalOptions="Center"
+                Clicked="cmdLeer_Clicked" />
+
+            <Button
+                x:Name="cmdActualizar"
+                Text="Actualizar"
+                HorizontalOptions="Center"
+                Clicked="cmdActualizar_Clicked" />
+
+            <Button
+                x:Name="cmdBorrar"
+                Text="Borrar"
+                HorizontalOptions="Center"
+                Clicked="cmdBorrar_Clicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
